@@ -1,0 +1,54 @@
+{
+  "name": "@solidexpert/ngx-validation",
+  "version": "22.0.0",
+  "description": "Angular form validators and template directives. Maintained port of ng2-validation.",
+  "keywords": [
+    "angular",
+    "forms",
+    "validation",
+    "validators",
+    "ng2-validation"
+  ],
+  "author": "solidexpert-ltd (https://github.com/solidexpert-ltd)",
+  "contributors": [
+    "YangYang Yu (https://github.com/yuyang041060120)"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/solidexpert-ltd/ngx-validation.git"
+  },
+  "bugs": {
+    "url": "https://github.com/solidexpert-ltd/ngx-validation/issues"
+  },
+  "homepage": "https://github.com/solidexpert-ltd/ngx-validation#readme",
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26"
+  },
+  "scripts": {
+    "build": "ng-packagr -p ng-package.json -c tsconfig.lib.prod.json",
+    "test": "node --test tests/api.test.mjs"
+  },
+  "peerDependencies": {
+    "@angular/common": "^22.0.0",
+    "@angular/core": "^22.0.0",
+    "@angular/forms": "^22.0.0",
+    "rxjs": "^7.8.2"
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.13.17",
+    "tslib": "^2.6.0"
+  },
+  "devDependencies": {
+    "@angular/common": "22.3.0",
+    "@angular/compiler": "22.3.0",
+    "@angular/compiler-cli": "22.3.0",
+    "@angular/core": "22.3.0",
+    "@angular/forms": "22.3.0",
+    "@angular/platform-browser": "22.3.0",
+    "ng-packagr": "22.3.0",
+    "rxjs": "^7.8.2",
+    "typescript": "~6.0.3",
+    "zone.js": "~0.16.3"
+  }
+}

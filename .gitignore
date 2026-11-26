@@ -1,0 +1,8 @@
+node_modules/
+dist/
+out-tsc/
+*.log
+.DS_Store
+.angular/
+.idea/
+.vscode/
