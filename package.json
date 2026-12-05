@@ -1,7 +1,7 @@
 {
   "name": "@solidexpert/ngx-validation",
   "version": "22.0.0",
-  "description": "Angular form validators and template directives. Maintained port of ng2-validation.",
+  "description": "Collection of reactive form validators and template-driven validation directives for Angular 22.",
   "keywords": [
     "angular",
     "forms",
@@ -21,7 +21,7 @@
   "bugs": {
     "url": "https://github.com/solidexpert-ltd/ngx-validation/issues"
   },
-  "homepage": "https://github.com/solidexpert-ltd/ngx-validation#readme",
+  "homepage": "https://docs.solid.expert/library/ngx-validation",
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || >=26"
   },

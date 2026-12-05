@@ -1,5 +1,11 @@
 # @solidexpert/ngx-validation
 
+<!-- solidexpert-ecosystem-start -->
+[![npm version](https://img.shields.io/npm/v/%40solidexpert%2Fngx-validation?color=cb3837&label=npm)](https://www.npmjs.com/package/@solidexpert/ngx-validation) [![Docs](https://img.shields.io/badge/docs-docs.solid.expert-3f78e0)](https://docs.solid.expert/library/ngx-validation) [![Maintained by Solidexpert](https://img.shields.io/badge/maintained%20by-solid.expert-1f2937)](https://solid.expert)
+
+> **Documentation:** [https://docs.solid.expert/library/ngx-validation](https://docs.solid.expert/library/ngx-validation) · **npm:** [`@solidexpert/ngx-validation`](https://www.npmjs.com/package/@solidexpert/ngx-validation) · **GitHub:** [solidexpert-ltd/ngx-validation](https://github.com/solidexpert-ltd/ngx-validation) · **Website:** [solid.expert](https://solid.expert)
+<!-- solidexpert-ecosystem-end -->
+
 Angular form validators and template directives, inspired by jQuery Validation.
 
 Maintained by [solidexpert-ltd](https://github.com/solidexpert-ltd).
